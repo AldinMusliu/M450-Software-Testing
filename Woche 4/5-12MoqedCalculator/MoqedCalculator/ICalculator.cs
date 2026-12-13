@@ -1,0 +1,16 @@
+﻿namespace MoqedCalculator
+{
+    public interface ICalculator
+    {
+        double Add(double left, double right);
+        double Subtract(double left, double right);
+        double Multiply(double left, double right);
+        double Divide(double left, double right);
+
+        double ConvertUsdToChf(double usd);
+        double ConvertChfToUsd(double chf);
+
+        double Eval(string expression);
+        double CollectDataFrom(IDataService dataService);
+    }
+}
